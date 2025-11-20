@@ -1,26 +1,23 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-
-
-/* Slim custom scrollbar */
-.sidebar-scrollable::-webkit-scrollbar {
-    width: 6px;
+/* Custom scrollbar styles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
 }
 
-.sidebar-scrollable::-webkit-scrollbar-track {
-    background-color: #f9f8f6;
-    border-radius: 10px;
+::-webkit-scrollbar-track {
+  background: hsl(var(--muted)); /* Use your theme's muted background */
+  border-radius: 10px;
 }
 
-.sidebar-scrollable::-webkit-scrollbar-thumb {
-    background-color: #666;
-    border-radius: 10px;
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground)); /* Use your theme's muted foreground */
+  border-radius: 10px;
 }
 
-.sidebar-scrollable::-webkit-scrollbar-thumb:hover {
-    background-color: #999;
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--foreground)); /* Darker thumb on hover */
 }
